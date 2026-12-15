@@ -63,7 +63,26 @@ class LinkedQueue:
         return self._size
 
     def roi_hang(self, value):
-        """PHA 2 (Mục 4.6). Ô tô có mã phiếu sửa value rời hàng: bỏ node đầu tiên có giá trị value.
-        Có thì trả True, không có thì trả False và hàng giữ nguyên."""
-        # PHA_2
-        pass
+        prev = None
+        curr = self.head
+    
+        while curr is not None:
+            if curr.value == value:  # Lưu ý: đổi thành curr.data nếu Node dùng thuộc tính data
+            # Trường hợp 1: Node cần xóa ở đầu hàng (head)
+                if prev is None:
+                    self.head = curr.next
+            # Trường hợp 2: Node cần xóa ở giữa hoặc cuối hàng
+                else:
+                    prev.next = curr.next
+            
+            # Nếu node bị xóa là node cuối hàng (hoặc là phần tử duy nhất)
+                if curr == self.tail:
+                    self.tail = prev
+                
+                self._size -= 1
+                return True
+            
+            prev = curr
+            curr = curr.next
+        
+        return False

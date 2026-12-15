@@ -3,7 +3,7 @@
 - **Mã đề:** 04
 - **Họ tên:** Phạm Việt Thành
 - **Lớp:** CNTT7
-- **Link repository:**
+- **Link repository:** https://github.com/DataStructure-and-Algorithms/HCM-KS25-CNTT7_CTDL-GT_H01
 - **Hệ điều hành (Windows/macOS):**
 - **Phiên bản Python (gõ `python --version`):** 3.14.5
 
